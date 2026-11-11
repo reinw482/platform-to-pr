@@ -1,1 +1,6 @@
+#virtual environments
 .venv/
+venv/
+
+# data 
+/data
