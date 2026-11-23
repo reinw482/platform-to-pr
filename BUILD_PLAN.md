@@ -45,7 +45,6 @@ I'm building this project to learn data engineering. I write the code; the AI as
 5. Investigate failing tests before fixing; log findings in README data notes.
 
 **Checkpoint:** `dbt build` passes; every fixed test has a data note.
-**Interview prep:** "How did you choose your grain?" "When did a test catch a real data problem?"
 
 ## Phase 3: Idempotency and CDC
 
@@ -60,7 +59,6 @@ I'm building this project to learn data engineering. I write the code; the AI as
 6. Simulate a second snapshot (edit, delete, add rows) and confirm each change is detected.
 
 **Checkpoint:** same file twice → identical counts; edited file → inserts/updates/deletes detected.
-**Interview prep:** "How do you make a pipeline idempotent?" "How would you backfill last March?"
 
 ## Phase 4: Move to the cloud
 
@@ -74,7 +72,6 @@ I'm building this project to learn data engineering. I write the code; the AI as
 5. Compare bytes scanned with and without a date filter.
 
 **Checkpoint:** `dbt build` passes on both `dev` and `prod`.
-**Interview prep:** "Why partition by that column?" "How did you keep credentials out of git?"
 
 ## Phase 5: Orchestration
 
@@ -87,7 +84,6 @@ I'm building this project to learn data engineering. I write the code; the AI as
 4. Break something on purpose and watch.
 
 **Checkpoint:** a scheduled run succeeds untouched; a forced failure alerts.
-**Interview prep:** "What happens if a task fails halfway?" "How would you rerun one week?"
 
 ## Phase 6: CI and observability
 
@@ -99,7 +95,6 @@ I'm building this project to learn data engineering. I write the code; the AI as
 4. Work on branches with PRs from now on.
 
 **Checkpoint:** a PR with a broken model shows a red check.
-**Interview prep:** "How do you know your data is right?"
 
 ## Phase 7: Second source + scale write-up
 
@@ -111,4 +106,3 @@ I'm building this project to learn data engineering. I write the code; the AI as
 4. README scaling notes: bytes scanned before/after partitioning; changes at 100× volume.
 
 **Checkpoint:** the second source needed zero mart changes.
-**Interview prep:** "How would this design change at much higher volume?"
