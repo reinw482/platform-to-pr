@@ -4,7 +4,7 @@ I'm building this project to learn data engineering. I write the code; the AI as
 
 ## Current phase
 
-**Phase 0 — Setup**  ← update this line whenever I move to a new phase
+**Phase 0 — Setup**  
 
 ---
 
@@ -19,7 +19,7 @@ I'm building this project to learn data engineering. I write the code; the AI as
 
 **Checkpoint:** I can explain what a virtual environment is and why `data/` is gitignored. I've written down 5 messy things in the raw CSV.
 
-## Phase 1: Thin end-to-end (local, DuckDB)
+## Phase 1: Thin end-to-end (local, DuckDB) ← current phase
 
 **Goal:** one command goes from download to an answered question.
 **Learn first:** ELT; raw / staging / mart layers; how dbt turns SQL files into tables.
