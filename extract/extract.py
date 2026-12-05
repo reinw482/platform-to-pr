@@ -2,7 +2,10 @@ import zipfile
 import requests
 import pathlib
 
-"""Download and extract the latest OpenPowerlifting bulk CSV."""
+"""
+Downloads and extracts the latest OpenPowerlifting bulk CSV.
+Download
+"""
 
 SOURCE_URL = (
     "https://openpowerlifting.gitlab.io/opl-csv/files/"
